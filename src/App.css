@@ -699,3 +699,136 @@ section {
     height: 44px;
   }
 }
+
+/* Education & About Extras */
+.education-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-left: 3px solid var(--accent-color);
+  border-radius: 10px;
+  padding: 1.25rem 1.5rem;
+  margin-bottom: 1.8rem;
+  text-align: left;
+}
+
+.about-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.8rem;
+}
+
+@media (max-width: 900px) {
+  .about-links {
+    justify-content: center;
+  }
+}
+
+.about-social-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--text-main);
+  font-size: 0.88rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.about-social-link:hover {
+  color: var(--accent-color);
+}
+
+/* Project Card Metadata */
+.project-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 0.35rem;
+}
+
+.project-meta h3 {
+  margin-bottom: 0;
+}
+
+.project-date {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--accent-color);
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.project-subtitle {
+  color: var(--text-main) !important;
+  font-weight: 500;
+  font-size: 0.95rem !important;
+  margin-bottom: 1rem !important;
+}
+
+.project-badge {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--accent-color);
+  background: rgba(255, 77, 90, 0.08);
+  border: 1px solid rgba(255, 77, 90, 0.3);
+  padding: 0.6rem 1.25rem;
+  border-radius: 30px;
+}
+
+/* Skills Meta Cards */
+.skills-meta-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+@media (max-width: 768px) {
+  .skills-meta-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.skills-meta-card {
+  background: var(--card-bg);
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  padding: 1.75rem 2rem;
+}
+
+.skills-meta-card h3 {
+  font-size: 1rem;
+  color: var(--accent-color);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+}
+
+/* Achievements Card */
+.achievement-card {
+  padding: 2.25rem;
+  border: 1px solid var(--border-color);
+  background: var(--card-bg);
+  border-radius: 12px;
+  transition: border-color 0.3s ease, transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.achievement-card:hover {
+  border-color: var(--accent-color);
+  transform: translateY(-4px);
+}
+
+/* Contact Socials */
+.contact-socials {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
