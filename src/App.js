@@ -46,10 +46,10 @@ function App() {
         <Hero />
         <About />
         <Experience />
-        <Activities />
         <Projects />
         <Skills />
         <Achievements />
+        <Activities />
         <Contact />
         <Footer />
       </div>
