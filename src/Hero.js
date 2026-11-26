@@ -21,11 +21,11 @@ export default function Hero() {
           <span style={{ color: 'var(--accent-color)', fontWeight: 600 }}>
             <Typewriter
               words={[
-                'Software Engineer Intern',
-                'Full-Stack Developer',
-                'Python + React Developer',
-                'Hackathon Organizer',
-                'Backend Developer'
+                'AI & ML Engineer',
+                'Multi-Agent & LLM Builder',
+                'Backend & Full-Stack Developer',
+                'AI/ML Researcher',
+                'Community Builder'
               ]}
               loop={0}
               cursor
