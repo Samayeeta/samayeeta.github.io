@@ -10,8 +10,8 @@ export default function Header({ toggleTheme, isDarkMode }) {
           <a href="#hero" className="nav-link">Home</a>
           <a href="#about" className="nav-link">About</a>
           <a href="#experience" className="nav-link">Experience</a>
-          <a href="#activities" className="nav-link">Activities</a>
           <a href="#projects" className="nav-link">Projects</a>
+          <a href="#skills" className="nav-link">Skills</a>
           <a href="#contact" className="nav-link">Contact</a>
 
           <button className="theme-toggle" onClick={toggleTheme} aria-label="Toggle Theme">
