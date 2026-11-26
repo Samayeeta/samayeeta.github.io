@@ -1,5 +1,5 @@
 import React from 'react';
-import { FaGithub, FaLinkedin } from 'react-icons/fa';
+import { FaGithub, FaLinkedin, FaEnvelope, FaGraduationCap, FaMapMarkerAlt } from 'react-icons/fa';
 
 export default function About() {
   return (
@@ -11,7 +11,7 @@ export default function About() {
           <div data-aos="fade-right" style={{ textAlign: 'center' }}>
             <img
               src={`${process.env.PUBLIC_URL}/picture.png`}
-              alt="Samayeeta"
+              alt="Samayeeta Maitra"
               style={{
                 width: '280px',
                 height: '280px',
@@ -21,25 +21,47 @@ export default function About() {
                 boxShadow: '0 0 30px rgba(255, 77, 90, 0.3)'
               }}
             />
+            <div style={{ marginTop: '1.5rem', display: 'inline-flex', alignItems: 'center', gap: '0.5rem', color: 'var(--text-muted)', fontSize: '0.9rem', fontWeight: 500 }}>
+              <FaMapMarkerAlt style={{ color: 'var(--accent-color)' }} />
+              New Delhi, India
+            </div>
           </div>
 
           <div data-aos="fade-left">
             <p style={{ fontSize: '1.4rem', color: 'var(--text-main)', marginBottom: '1.5rem', fontWeight: 600, lineHeight: 1.4 }}>
-              I'm Samayeeta.
+              I'm Samayeeta Maitra.
             </p>
-            <p style={{ color: 'var(--text-muted)', marginBottom: '1.5rem' }}>
-              I'm especially interested in backend development and the practical application of AI in building intelligent systems. I specialize in Python and React. Currently, I'm a Software Development Intern at Thakral Group, where I'm focused on developing the backend services and API integrations for their system's banking chatbot.
+            <p style={{ color: 'var(--text-muted)', marginBottom: '1.3rem' }}>
+              I'm a Computer Science graduate (B.Tech, 2026) building LLM-powered, multi-agent, and NLP systems, with backend engineering internships and AI-for-healthcare exposure. Previously, I helped conduct AI/ML research with the Armed Forces at iDEX (Ministry of Defence, Govt. of India) as an iDEAL Intern.
             </p>
-            <p style={{ color: 'var(--text-muted)', marginBottom: '2rem' }}>
-              Outside of work, I'm deeply involved in community leadership. I love organizing tech events and am curious about how we can make complex software more intuitive and accessible for everyone.
+            <p style={{ color: 'var(--text-muted)', marginBottom: '1.8rem' }}>
+              Currently, I work as a Growth Associate at Clinsight AI (a US-based AI healthcare startup) and as a Software Development Intern at Thakral Information Systems. I am seeking an MS in applied ML and trustworthy AI.
             </p>
 
-            <div style={{ display: 'flex', gap: '2rem' }}>
-              <a href="https://github.com/Samayeeta" target="_blank" rel="noreferrer" style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', color: 'var(--text-main)', fontSize: '0.9rem', fontWeight: 600 }}>
-                <FaGithub size={22} /> GITHUB
+            <div className="education-card">
+              <div style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', color: 'var(--accent-color)', fontSize: '0.8rem', fontWeight: 700, textTransform: 'uppercase', letterSpacing: '1px', marginBottom: '0.5rem' }}>
+                <FaGraduationCap size={16} /> Education
+              </div>
+              <h3 style={{ fontSize: '1.1rem', color: 'var(--text-main)', marginBottom: '0.35rem' }}>
+                B.Tech in Computer Science and Engineering
+              </h3>
+              <div style={{ display: 'flex', flexWrap: 'wrap', gap: '1rem', fontSize: '0.82rem', fontWeight: 600, color: 'var(--accent-color)', marginBottom: '0.6rem' }}>
+                <span>Jul 2022 – Jul 2026</span>
+              </div>
+              <p style={{ color: 'var(--text-muted)', fontSize: '0.82rem', lineHeight: 1.5 }}>
+                <strong style={{ color: 'var(--text-main)' }}>Coursework:</strong> Data Structures &amp; Algorithms, Discrete Math, Linear Algebra, Probability &amp; Statistics, Numerical Methods, Machine Learning, AI, DBMS
+              </p>
+            </div>
+
+            <div className="about-links">
+              <a href="https://github.com/Samayeeta" target="_blank" rel="noreferrer" className="about-social-link">
+                <FaGithub size={20} /> GITHUB
               </a>
-              <a href="https://linkedin.com/in/samayeeta-maitra" target="_blank" rel="noreferrer" style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', color: 'var(--text-main)', fontSize: '0.9rem', fontWeight: 600 }}>
-                <FaLinkedin size={22} /> LINKEDIN
+              <a href="https://linkedin.com/in/samayeeta-maitra" target="_blank" rel="noreferrer" className="about-social-link">
+                <FaLinkedin size={20} /> LINKEDIN
+              </a>
+              <a href="mailto:samayeetamaitra202@gmail.com" className="about-social-link">
+                <FaEnvelope size={18} /> EMAIL
               </a>
             </div>
           </div>
