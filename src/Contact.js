@@ -126,10 +126,20 @@ export default function Contact() {
         )}
 
         <div style={{ marginTop: '4rem', textAlign: 'center' }}>
-          <p style={{ color: 'var(--text-muted)', marginBottom: '1.5rem' }}>Or reach out via socials</p>
-          <a href="https://linkedin.com/in/samayeeta-maitra" target="_blank" rel="noreferrer" className="btn-cta" style={{ fontSize: '0.8rem' }}>
-            LINKEDIN
-          </a>
+          <p style={{ color: 'var(--text-muted)', marginBottom: '1.5rem' }}>
+            Or reach out directly · New Delhi, India
+          </p>
+          <div className="contact-socials">
+            <a href="mailto:samayeetamaitra202@gmail.com" className="btn-cta" style={{ fontSize: '0.8rem' }}>
+              EMAIL
+            </a>
+            <a href="https://linkedin.com/in/samayeeta-maitra" target="_blank" rel="noreferrer" className="btn-cta" style={{ fontSize: '0.8rem' }}>
+              LINKEDIN
+            </a>
+            <a href="https://github.com/Samayeeta" target="_blank" rel="noreferrer" className="btn-cta" style={{ fontSize: '0.8rem' }}>
+              GITHUB
+            </a>
+          </div>
         </div>
       </div>
     </section>
