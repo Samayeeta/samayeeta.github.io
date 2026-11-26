@@ -3,54 +3,43 @@ import { FaMapMarkerAlt } from 'react-icons/fa';
 
 const EXPERIENCE = [
   {
-    title: 'Software Development Intern',
+    title: 'Growth Associate',
+    company: 'Clinsight AI (US-based AI healthcare startup)',
+    location: 'Remote (San Francisco, CA, USA)',
+    date: 'Oct 2026 – Present',
+    details: [
+      'Support growth and customer acquisition for AI clinical solutions in the US.',
+      'Analyse healthcare-AI market data using Python and SQL.'
+    ]
+  },
+  {
+    title: 'iDEAL Intern',
+    company: 'Defence Innovation Organisation (DIO) – iDEX, Ministry of Defence, Govt. of India',
+    location: 'New Delhi, India',
+    date: 'Jul 2026 – Oct 2026',
+    details: [
+      'Researched 15+ AI/ML problem statements for the Army, Navy, and Air Force; benchmarked India/US/UK/Israel capabilities by TRL.',
+      'Assisted feasibility assessments of 10+ startup proposals for the High Powered Steering Committee (HPSC).'
+    ]
+  },
+  {
+    title: 'Software Development Intern, Digital Solutions',
     company: 'Thakral Information Systems',
     location: 'Remote, India',
-    date: 'Oct 2025 - Present',
+    date: 'Oct 2025 – Present',
     details: [
-      'Full Stack Banking Chatbot: Developing a banking chatbot with React/Vite (UI) and Node.js/Express (services), using MongoDB + Mongoose for structured persistence.',
-      'Controlled GenAI Execution: Implementing a controlled Gemini intent-to-action pipeline where natural-language requests resolve to allowlisted backend operations.',
-      'REST API Design: Designing REST APIs for users, accounts, and transactions; validating end-to-end flows in Postman.',
-      'Production-Aligned Delivery: Building secret-safe patterns and Docker-compatible workflows to support deployment readiness.'
+      'Built banking-chatbot backend (Express.js, MongoDB) with schema validation and role-based access control.',
+      'Built an intent-to-action pipeline mapping natural language to approved APIs, reducing hallucination risk, alongside React + Vite UIs.'
     ]
   },
   {
     title: 'Software Engineering Intern',
-    company: 'HireBuddy',
+    company: 'HireBuddy (AI-powered job-search platform)',
     location: 'Remote, India',
-    date: 'Dec 2024 - Mar 2025',
+    date: 'Dec 2024 – Mar 2025',
     details: [
-      'AI Resume Analysis: Built an AI-powered resume analysis workflow using Python, Gemini API, and NLP; improved relevance across 1,000+ user profiles.',
-      'ATS Optimization: Developed automated parsing and document generation pipelines using Python, Jinja2, and PDFKit.'
-    ]
-  },
-  {
-    title: 'Prompt Engineering Intern',
-    company: 'Bundled AI',
-    location: 'Remote, USA',
-    date: 'Feb 2025 - Jun 2025',
-    details: [
-      'Evaluation & Experimentation: Designed prompt experiments for image generative models; iterated on inference parameters to improve repeatability.',
-      'Workflow Optimization: Systematic prompt pattern testing to reduce failure modes and improve output consistency.'
-    ]
-  },
-  {
-    title: 'Research Intern',
-    company: 'Classe365',
-    location: 'Remote, Australia',
-    date: 'Jul 2023 - Oct 2023',
-    details: [
-      'Market & Competitive Research: Assessed positioning and feature gaps across global EdTech student management platforms.',
-      'Strategic Documentation: Authored research-backed white papers to support product strategy and roadmap discussions with stakeholders.'
-    ]
-  },
-  {
-    title: 'Website Analyst Intern',
-    company: 'Fruitbowl Digital',
-    location: 'Remote, India',
-    date: 'Sep 2022 - Apr 2023',
-    details: [
-      'Digital Analytics & SEO: Analyzed user behavior using Google Ads and web analytics; improved SEO content strategy for high-profile clients like BMW and Tata.'
+      'Built an AI resume builder used by 10,000+ users featuring LLM generation and ATS scoring.',
+      'Improved resume parsing reliability across 1,000+ document formats.'
     ]
   }
 ];
@@ -59,31 +48,31 @@ export default function Experience() {
   return (
     <section id="experience">
       <div className="container">
-        <h2 className="section-headline" data-aos="fade-up">Professional Experience</h2>
+        <h2 className="section-headline" data-aos="fade-up">Experience</h2>
 
         <div className="experience-timeline">
           {EXPERIENCE.map((exp, index) => (
             <div key={index} className="experience-item" data-aos="fade-up">
               <div className="experience-card">
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: '1rem', marginBottom: '1rem' }}>
-                  <div style={{ flex: 1 }}>
-                    <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', marginBottom: '0.8rem' }}>
-                      <h3 style={{ fontSize: '1.8rem', fontWeight: 700, color: 'var(--text-main)', margin: 0 }}>{exp.title}</h3>
-                      <div className="exp-location" style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', whiteSpace: 'nowrap' }}>
-                        <FaMapMarkerAlt style={{ color: 'var(--accent-color)' }} />
+                  <div style={{ flex: 1, minWidth: '240px' }}>
+                    <div style={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: '0.8rem 1rem', marginBottom: '0.6rem' }}>
+                      <h3 style={{ fontSize: '1.6rem', fontWeight: 700, color: 'var(--text-main)', margin: 0 }}>{exp.title}</h3>
+                      <div className="exp-location">
+                        <FaMapMarkerAlt style={{ color: 'var(--accent-color)', flexShrink: 0 }} />
                         {exp.location}
                       </div>
                     </div>
-                    <p style={{ fontSize: '1.3rem', fontWeight: 600, color: 'var(--accent-color)' }}>
+                    <p style={{ fontSize: '1.15rem', fontWeight: 600, color: 'var(--accent-color)' }}>
                       {exp.company}
                     </p>
                   </div>
                   <span style={{
-                    color: 'var(--bg-color)',
+                    color: '#fff',
                     background: 'var(--accent-color)',
                     padding: '8px 18px',
                     borderRadius: '25px',
-                    fontSize: '0.9rem',
+                    fontSize: '0.85rem',
                     fontWeight: 700,
                     whiteSpace: 'nowrap'
                   }}>
@@ -91,9 +80,9 @@ export default function Experience() {
                   </span>
                 </div>
 
-                <ul style={{ color: 'var(--text-muted)', paddingLeft: '1.2rem', listStyle: 'square', marginTop: '1.5rem' }}>
+                <ul style={{ color: 'var(--text-muted)', paddingLeft: '1.2rem', listStyle: 'square', marginTop: '1.25rem' }}>
                   {exp.details.map((d, i) => (
-                    <li key={i} style={{ marginBottom: '0.8rem', lineHeight: 1.6 }}>{d}</li>
+                    <li key={i} style={{ marginBottom: '0.75rem', lineHeight: 1.6 }}>{d}</li>
                   ))}
                 </ul>
               </div>
